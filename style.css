@@ -1,0 +1,36 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin-top: 50px;
+}
+
+#profileCard {
+    width: 300px;
+    margin: auto;
+    padding: 20px;
+
+    border: 2px solid lightgray;
+    border-radius: 10px;
+
+    transition: 0.3s;
+}
+
+#profileImage {
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+button {
+    display: block;
+    width: 100%;
+
+    margin: 10px 0;
+    padding: 10px;
+
+    cursor: pointer;
+}
+
+.active-status {
+    background-color: lightgreen;
+    border-color: green;
+}
